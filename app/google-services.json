@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "640069651467",
+    "project_id": "fcmnotif-bee57",
+    "storage_bucket": "fcmnotif-bee57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640069651467:android:f707f77d1036216f0d0b0e",
+        "android_client_info": {
+          "package_name": "com.galfinilhami.fcmnotif"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnBQ_ReEToZAH-hIQbhkoxIJxj8TqizB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
